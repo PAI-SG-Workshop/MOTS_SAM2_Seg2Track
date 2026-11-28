@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-mots_sam2_seg2track)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # MOTS_SAM2_Seg2Track
 
 **Seg2Track-SAM2** - zero-shot tracking by segmentation (SAM2.1-large prompted with the detections) on
